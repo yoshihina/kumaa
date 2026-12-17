@@ -1,0 +1,21 @@
+
+# Local credentials and generated artifacts
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.sqlite*
+*.db
+*.log
+*.bak
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+.next/
+dist/
+output/
+logfiles/
+logs/
